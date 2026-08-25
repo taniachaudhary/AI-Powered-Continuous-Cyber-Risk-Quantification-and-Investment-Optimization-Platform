@@ -1,5 +1,3 @@
-# CyberQuant AI - SIH Round 1 with Basic ML
-
 This version includes a basic machine-learning model.
 
 ## What the AI model does
@@ -44,11 +42,3 @@ python train_ai_model.py
 streamlit run app.py
 ```
 
-## Important limitation
-
-The training dataset is synthetic and is used only to demonstrate the ML
-pipeline for SIH Round 1. It must not be described as a production-quality
-breach prediction model.
-
-For Round 2, the likelihood layer can be improved with real NVD/CVSS, EPSS,
-CISA KEV, and organisation-specific telemetry.
