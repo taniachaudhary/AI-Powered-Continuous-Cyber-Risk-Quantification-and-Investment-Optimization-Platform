@@ -1,0 +1,11 @@
+asset_id,asset_name,department,criticality,internet_exposed,cvss,mfa,edr,patched,financial_impact
+A001,Payment Server,Payments,5,Yes,9.8,No,Yes,No,10000000
+A002,Customer Database,Operations,5,No,8.6,Yes,Yes,No,8000000
+A003,Public Website,Marketing,3,Yes,7.5,Yes,No,No,3000000
+A004,HR Server,HR,3,No,6.8,Yes,Yes,Yes,2000000
+A005,Cloud Storage,IT,4,Yes,8.2,No,Yes,Yes,5000000
+A006,Mobile API,Digital,5,Yes,9.2,Yes,Yes,No,9000000
+A007,Email Server,IT,4,Yes,7.9,Yes,Yes,No,4500000
+A008,Backup Server,IT,4,No,6.1,Yes,Yes,Yes,3500000
+A009,Finance ERP,Finance,5,No,8.8,Yes,No,No,7000000
+A010,Employee Portal,HR,3,Yes,7.1,Yes,Yes,Yes,2500000

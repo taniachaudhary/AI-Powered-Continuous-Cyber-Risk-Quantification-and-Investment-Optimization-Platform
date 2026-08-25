@@ -1,0 +1,6 @@
+control_id,action,cost,likelihood_reduction,impact_reduction
+MFA,Enable MFA for privileged/critical access,300000,0.3,0.05
+PATCH,Patch critical vulnerabilities,200000,0.6,0.05
+EDR,Deploy/expand endpoint detection and response,500000,0.2,0.2
+SEGMENT,Network segmentation,700000,0.25,0.2
+BACKUP,Improve tested backups and recovery,400000,0.0,0.35
